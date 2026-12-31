@@ -40,7 +40,7 @@ if (form) {
             `I am interested in: ${data.get('service')}.\n\n` +
             `Message: ${data.get('message')}`;
 
-        const whatsappNumber = '256762623030';
+        const whatsappNumber = '256776533272';
 
         const whatsappURL =
             `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
